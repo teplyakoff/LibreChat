@@ -7,6 +7,8 @@
   </h1>
 </p>
 
+<!-- Test update: LibreChat supports sending user access tokens to LLM providers via custom headers -->
+
 <p align="center">
   <a href="https://discord.librechat.ai"> 
     <img
